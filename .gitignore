@@ -1,0 +1,13 @@
+# Never commit anything that came from a real network.
+querylog*
+reports/
+*.report.html
+*.report.json
+*.csv
+
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
